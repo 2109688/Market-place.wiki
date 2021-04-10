@@ -3,17 +3,27 @@ _6 April 2021 _
 
 **Members present:**
 
-Rylan Perumal (instructor)
-Shlomo Brill
-Moshe Brill
-Sithole Tawanda
-Shan O’Neil (minutes writer)
-Sisonke Msezane
-Yaakov Bril
-Vusumzi Booi (meeting organiser)
+* Rylan Perumal (instructor)
+
+* Shlomo Brill
+
+* Moshe Brill
+
+* Sithole Tawanda
+
+* Shan O’Neil (minutes writer)
+
+* Sisonke Msezane
+
+* Yaakov Bril
+
+* Vusumzi Booi (meeting organiser)
 
 **Members missing:**
+
 None
+
+### Meeting Recap
 
 _Three user stories:_ Registration + Login + Homepage (For Sprint 1 only Registration and Login are expected to be done)
 
@@ -70,3 +80,83 @@ Homepage doesn’t need to be done for Sprint 1, but it’s highly recommended w
 
 Most people use a GraphQL/Key based database, but a relational database is much easier 
  
+# Sprint Retrospective Part 1
+_09-April-2021_
+
+**Members present:**
+
+* Rylan Perumal (instructor)
+
+* Shlomo Brill
+
+* Moshe Brill
+
+* Sithole Tawanda
+
+* Shan O’Neil (minutes writer)
+
+* Yaakov Bril
+
+* Vusumzi Booi (meeting organiser)
+
+**Members missing:**
+
+* Sisonke Msezane
+
+### Meeting recap
+
+Showed Rylan our Register + Log In page
+
+Make password inputs hidden (Instead of displaying 1234 it should be ****)
+
+Add a navigation bar and put the logout button in there as well as the other buttons the site will have.
+
+Add things to backlog THEN move it to the relevant sprint.
+Homepage with categories + on click modal should be priority on the backlog
+Filling each product with product information should be at the top of the backlog/work on it for now
+
+Another Sprint meeting next week Friday
+
+Keep working on user stories until the Sprint Retrospective on Monday, then Friday we’ll talk about Sprint 2.
+
+_Proof of Scrum meetings:_
+* Retrospective: Type up documents/minutes + attach video of it
+* Daily Scrums: Export chat logs (Like whatsapp/discord chat logs)
+
+_Sprint Retrospective is two parts_
+One part is the marking, the other is the interpersonal group retrospective meeting where we discuss
+-What went wrong
+-What could we have done better
+-Issues among the team
+Summarize into a word document afterwards
+
+_Documentation:_
+Need 4 sets of documents
+-1 for sprint planning (add 5th meeting, backlog of refinement, just make it a separate section, talk about everything that we did in the backlog like adding or removing things, moving things up or down)
+-1 for daily scrums
+-1 for review meetings
+-1 for interpersonal sprint retrospective
+
+_Preparing for Sprint 1 deadline_
+For Monday we should get a finished version of our Sprint 1 product on Git, and even if we continue working on the project, we show the Sprint 1 finalized version on Git.
+For that sprint 1 release, it should be created so that Rylan can just pull the release and open it, and run the program perfectly.
+
+Minutes should be uploaded as a word folder to Taiga or as a wiki article on GitHub (Shan is putting them on there)
+
+* Sprint Planning: Backlog related things, requirements for the project
+* Review Meetings: Rylan’s review of our planning and backlog
+* Test Driven Design (And the GitHub Badge – 20 minutes into the relevant meeting): For now, you aren’t expected to implement tests yet, but for every user story there is an acceptance criteria (Answer the question who/what/why). The acceptance tests generally happen at the end of a design/deployment of your product. 
+
+Must have at least one acceptance test per user story, but most user stories have multiple.
+Basically these tests are: Given specific inputs like the correct/incorrect details what should happen afterwards? 
+When you connect your Travis CI environment you can add a build status badge to your GitHub home page, that badge says what your current build status on the project is.
+
+_GitHub badges:_
+What they mean by badges is the Travis CI badge should say build successful and the code coverage badge should be a high %. Most important is that the badges are just there (even if for now they are a low percentage)
+For now, the Travis CI badge should just return build successful since we have no unit tests, but once we start adding them it will run the tests through our program and return a response to us.
+
+_User Stories Format + Acceptance Criteria (25:20 minutes into the relevant meeting):_ 
+From what it sounds to me, this is basically answering the question “Why is the user interacting with this?” so for a registration page it’s simple “To register an account”. But I’m not 100% sure since Rylan glossed over it.
+The acceptance criteria are just testing for all possible things that can happen
+So for example Test 1 would be all correct inputs are given, and when you try to submit the details, the input is seen as valid while Test 2 would be if some part of the input is invalid and the program will spit out an error message.
+Rylan specifically mentions if the date of birth input is valid or invalid as acceptance criteria, so I’m not sure if you’d have a test for each input on a registration page for example but it would make sense to me that you would.
