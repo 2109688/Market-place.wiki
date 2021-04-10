@@ -160,3 +160,51 @@ From what it sounds to me, this is basically answering the question “Why is th
 The acceptance criteria are just testing for all possible things that can happen
 So for example Test 1 would be all correct inputs are given, and when you try to submit the details, the input is seen as valid while Test 2 would be if some part of the input is invalid and the program will spit out an error message.
 Rylan specifically mentions if the date of birth input is valid or invalid as acceptance criteria, so I’m not sure if you’d have a test for each input on a registration page for example but it would make sense to me that you would.
+
+# Sprint Retrospective Part 2
+_09-April-2021_
+
+**Members present:**
+
+* Rylan Perumal (instructor)
+
+* Shlomo Brill
+
+* Moshe Brill
+
+* Sithole Tawanda
+
+* Shan O’Neil (minutes writer)
+
+* Yaakov Bril
+
+* Vusumzi Booi (meeting organiser)
+
+**Members missing:**
+
+* Sisonke Msezane
+
+### Meeting recap
+
+_Roles_
+We will have roles going forward. (Specific roles to specific people to be more efficient) 
+Talk about github and who does which user stories. Everyone needs to commit something to github for the project so if required we can have some people edit and resubmit code as necessary. They’ll also check how frequently you commit things to the github and make changes, everyone needs to make these changes. 
+Everyone should’ve received a github invitation, some people have not joined yet. Everyone needs to make sure they have access to taiga.io and github. 
+If you need any sort of help with github talk to Shlomo he’ll help you get set up and explain how to commit code to it. 
+Roles: 
+-Updating Taiga.io (User Stories + Backlog + Tasks): William (2109688) -Taking Notes of the meetings + proof of meetings: Shan (2295593) -Software Sprint: 
+Further work on Login Page + Registration: Yaakov (2153048) + Tawanda (2154154) 
+Further work on the Home Page: Moshe (2153026) 
+-Github Wiki (Software Architecture and Design): Tawanda (2154154) + Shan (2295593) 
+-Continuous Integration: Shlomo (2153068)  
+-Test Driven Desgin: Sisonke? (2130644) + Shan (2295593) + William (2109688) 
+-Project Polish: Meeting on Sunday 
+
+_Meeting Schedule_
+Setting up a schedule to meet on a regular basis for regular meetings/scrums. 
+Lots of suggestions are being thrown around for the 2nd meeting to prepare for Rylan, here is what people have somewhat agreed upon but everything is still tentative. 
+1) Every Friday straight after our meeting with Rylan 
+2) Every Thursday at 1pm (To prepare for the meeting with Rylan) 
+3) If we feel like we need more meetings we can schedule more throughout the week 
+We have another meeting scheduled for Sunday (11 April) at 1pm 
+Future meetings we can discuss what everyone has done and if anyone needs help or is confused about anything we can help each other. 
