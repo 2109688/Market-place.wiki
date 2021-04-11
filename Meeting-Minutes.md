@@ -1,5 +1,5 @@
 # Scrum backlog refinement 
-_6 April 2021 _
+_6 April 2021_
 
 **Members present:**
 
