@@ -18,6 +18,8 @@ None
 
 [Scrum discord meeting proof](https://docdro.id/xXG5h1S)
 
+[Discord Homepage Scrum](https://docdro.id/26tfl5D)
+
 ### Meeting Recap
 
 _Three user stories:_ Registration + Login + Homepage (For Sprint 1 only Registration and Login are expected to be done)
@@ -216,8 +218,6 @@ _6 April 2021_
 None
 
 [Discord Daily Scrum](https://docdro.id/JE7PG3D)
-
-[Discord Homepage Scrum](https://docdro.id/26tfl5D)
 
 [WhatsApp Daily Scrum](https://docdro.id/BjFzDmR)
 
