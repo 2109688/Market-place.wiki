@@ -207,3 +207,65 @@ Setting up a schedule to meet on a regular basis for regular meetings/scrums. Lo
 2) Every Thursday at 1pm (To prepare for the meeting with Rylan) 
 3) If we feel like we need more meetings we can schedule more throughout the week 
 We have another meeting scheduled for Sunday (11 April) at 1pm. Future meetings we can discuss what everyone has done and if anyone needs help or is confused about anything we can help each other. 
+
+# Daily Scrums
+
+_6 April 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Sisonke Msezane
+* Yaakov Brill
+* Vusumzi Booi (meetings organiser)
+
+**Members missing:**
+
+None
+
+[Discord Daily Scrum](https://docdro.id/JE7PG3D)
+
+[Discord Homepage Scrum](https://docdro.id/26tfl5D)
+
+[WhatsApp Daily Scrum](https://docdro.id/BjFzDmR)
+
+_7 April 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Sisonke Msezane
+* Yaakov Brill
+* Vusumzi Booi (meetings organiser)
+
+**Members missing:**
+
+None
+
+[WhatsApp Daily Scrum](https://docdro.id/4MLE6wG)
+
+_9 April 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Sisonke Msezane
+* Yaakov Brill
+* Vusumzi Booi (meetings organiser)
+
+**Members missing:**
+
+None
+
+[Login and Registration Page Scrum](https://docdro.id/dH3oxdk)
+
+[WhatsApp Daily Scrum](https://docdro.id/ofcmsee)
