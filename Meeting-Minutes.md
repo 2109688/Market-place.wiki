@@ -18,7 +18,9 @@ None
 
 [Scrum discord meeting proof](https://docdro.id/xXG5h1S)
 
-[Discord Homepage Scrum](https://docdro.id/26tfl5D)
+[Discord Homepage planning](https://docdro.id/26tfl5D)
+
+[Discord Registration and Login planning](https://docdro.id/1Uzf5Ae)
 
 ### Meeting Recap
 
