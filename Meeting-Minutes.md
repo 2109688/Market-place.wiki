@@ -111,18 +111,21 @@ _Proof of Scrum meetings:_
 * Daily Scrums: Export chat logs (Like whatsapp/discord chat logs)
 
 _Sprint Retrospective is two parts_
+
 One part is the marking, the other is the interpersonal group retrospective meeting where we discuss
--What went wrong
--What could we have done better
--Issues among the team
+* What went wrong
+* What could we have done better
+* Issues among the team
+
 Summarize into a word document afterwards
 
 _Documentation:_
+
 Need 4 sets of documents
--1 for sprint planning (add 5th meeting, backlog of refinement, just make it a separate section, talk about everything that we did in the backlog like adding or removing things, moving things up or down)
--1 for daily scrums
--1 for review meetings
--1 for interpersonal sprint retrospective
+* 1 for sprint planning (add 5th meeting, backlog of refinement, just make it a separate section, talk about everything that we did in the backlog like adding or removing things, moving things up or down)
+* 1 for daily scrums
+* 1 for review meetings
+* 1 for interpersonal sprint retrospective
 
 _Preparing for Sprint 1 deadline_
 For Monday we should get a finished version of our Sprint 1 product on Git, and even if we continue working on the project, we show the Sprint 1 finalized version on Git.
