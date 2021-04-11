@@ -4,19 +4,12 @@ _6 April 2021_
 **Members present:**
 
 * Rylan Perumal (instructor)
-
 * Shlomo Brill
-
 * Moshe Brill
-
 * Sithole Tawanda
-
 * Shan O’Neil (minutes writer)
-
 * Sisonke Msezane
-
 * Yaakov Bril
-
 * Vusumzi Booi (meeting organiser)
 
 **Members missing:**
@@ -86,17 +79,11 @@ _09-April-2021_
 **Members present:**
 
 * Rylan Perumal (instructor)
-
 * Shlomo Brill
-
 * Moshe Brill
-
 * Sithole Tawanda
-
 * Shan O’Neil (minutes writer)
-
 * Yaakov Bril
-
 * Vusumzi Booi (meeting organiser)
 
 **Members missing:**
@@ -167,17 +154,11 @@ _09-April-2021_
 **Members present:**
 
 * Rylan Perumal (instructor)
-
 * Shlomo Brill
-
 * Moshe Brill
-
 * Sithole Tawanda
-
 * Shan O’Neil (minutes writer)
-
 * Yaakov Bril
-
 * Vusumzi Booi (meeting organiser)
 
 **Members missing:**
