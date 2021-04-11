@@ -280,3 +280,22 @@ _11 April 2021_
 
 * Sisonke Msezane
 
+Sisonke missing 
+
+Yaakov posted code onto GitHub. Says readme can be improved.
+ 
+Auto login functionality has been added. Passwords are now hidden on the webpage. 
+
+_Checking how everyone progressed with the roles they were assigned to_
+ 
+* Wiki has been updated with meeting minutes + Home/Getting Started. 
+* Login/Registration was slightly refined. 
+* Meeting minutes were written and published on GitHub. 
+* Taiga user stories were updated and acceptance criteria added. 
+* Continuous Integration hasn’t been implemented yet due to technical difficulties. Test Driven Design hasn’t been worked on since it’s mostly for Sprint 2 
+
+Discussing the Taiga backlog + user stories, specifically wanting more things in the backlog.
+
+Discussing Test Driven Design, specifically not having the badge yet for the marking rubric.
+
+Lastly, everyone is asked to push something to GitHub and contribute to GitHub. 
