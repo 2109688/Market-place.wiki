@@ -232,6 +232,8 @@ None
 
 [WhatsApp Daily Scrum](https://docdro.id/BjFzDmR)
 
+***
+
 _7 April 2021_
 
 **Members present:**
@@ -249,6 +251,8 @@ _7 April 2021_
 None
 
 [WhatsApp Daily Scrum](https://docdro.id/4MLE6wG)
+
+***
 
 _9 April 2021_
 
@@ -269,3 +273,21 @@ None
 [Login and Registration Page Scrum](https://docdro.id/dH3oxdk)
 
 [WhatsApp Daily Scrum](https://docdro.id/ofcmsee)
+
+***
+
+_9 April 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi (meetings organiser)
+
+**Members missing:**
+
+* Sisonke Msezane
+
