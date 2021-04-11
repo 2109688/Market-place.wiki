@@ -22,7 +22,7 @@ _Three user stories:_ Registration + Login + Homepage (For Sprint 1 only Registr
 
 If user has an existing account, then they can log in with their credentials, else they can register for account. 
 
-For login we can have the user login using either their username or email address and password (We chose username) 
+For login we can have the user login using either their username or email address and password (We chose email) 
 For registration we want to capture their first – and last name, date of birth, email address, username and password. 
 
 Passwords need to be encrypted. 
