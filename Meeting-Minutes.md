@@ -64,6 +64,11 @@ In 2nd semester we MIGHT develop an app, but for now just worry about the websit
 Setting up everything on Taiga? Set up the user stories Rylan gave us and a product backlog for everything, write everything in user story format. Each user story should have at least one acceptance criteria but most will have more. For now, only worry about doing this for the ones in the current Sprint. 
 
 After we put it all onto Taiga, we can split the user stories up into different tasks.
+
+_We split the roles as followed:_
+* Registration + Login: Shan, William, Shlomo, Yaakov
+* Homepage: Moshe, Sisonke
+* Database: Yaakov
  
 Use GitHub for version control. 
 
