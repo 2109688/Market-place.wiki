@@ -1,1 +1,3 @@
-Getting Started
+**REGISRATION AND LOGIN**
+
+The registration page requires you to enter your name and surname, date of birth, email address and password. The password does not accept anything less than 8 characters. The details are stored in firebase where the user password is encrypted.(Upon registration you will receive and email where you can confirm that the email you entered is yours.)In the login page you will only be required to enter password and login.(If you forgot your password, you will go to forgot password, then you'll be required to answer a security question or receive an email will a reset password link) 
