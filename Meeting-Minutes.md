@@ -1,4 +1,4 @@
-# Scrum backlog refinement + Sprint Planning
+# Scrum backlog refinement + Sprint planning
 _6 April 2021_
 
 **Members present:**
