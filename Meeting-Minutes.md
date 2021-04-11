@@ -195,7 +195,9 @@ Everyone should’ve received a github invitation, some people have not joined y
 If you need any sort of help with github talk to Shlomo he’ll help you get set up and explain how to commit code to it. 
 Roles: 
 
-* Updating Taiga.io (User Stories + Backlog + Tasks): William (2109688) -Taking Notes of the meetings + proof of meetings: Shan (2295593) -Software Sprint: 
+* Updating Taiga.io (User Stories + Backlog + Tasks): William (2109688) 
+* Taking Notes of the meetings + proof of meetings: Shan (2295593) 
+* Software Sprint: 
 Further work on Login Page + Registration: Yaakov (2153048) + Tawanda (2154154) 
 Further work on the Home Page: Moshe (2153026) 
 * Github Wiki (Software Architecture and Design): Tawanda (2154154) + Shan (2295593) 
