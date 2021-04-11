@@ -1,23 +1,4 @@
-# Scrum Planning
-_6 April 2021_
-
-**Members present:**
-
-* Shlomo Brill
-* Moshe Brill
-* Sithole Tawanda
-* Shan O’Neil (minutes writer)
-* Sisonke Msezane
-* Yaakov Brill
-* Vusumzi Booi (meetings organiser)
-
-**Members missing:**
-
-None
-
-[Scrum discord meeting proof](https://docdro.id/xXG5h1S)
-
-# Scrum backlog refinement
+# Scrum backlog refinement + Scrum Planning
 _6 April 2021_
 
 **Members present:**
@@ -34,6 +15,8 @@ _6 April 2021_
 **Members missing:**
 
 None
+
+[Scrum discord meeting proof](https://docdro.id/xXG5h1S)
 
 ### Meeting Recap
 
