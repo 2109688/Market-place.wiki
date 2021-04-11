@@ -187,20 +187,24 @@ _09-April-2021_
 ### Meeting recap
 
 _Roles_
+
 We will have roles going forward. (Specific roles to specific people to be more efficient) 
-Talk about github and who does which user stories. Everyone needs to commit something to github for the project so if required we can have some people edit and resubmit code as necessary. They’ll also check how frequently you commit things to the github and make changes, everyone needs to make these changes. 
+Talk about github and who does which user stories. Everyone needs to commit something to github for the project so if required we can have some people edit and resubmit code as necessary. They’ll also check how frequently you commit things to the github and make changes, everyone needs to make these changes.
+ 
 Everyone should’ve received a github invitation, some people have not joined yet. Everyone needs to make sure they have access to taiga.io and github. 
 If you need any sort of help with github talk to Shlomo he’ll help you get set up and explain how to commit code to it. 
 Roles: 
--Updating Taiga.io (User Stories + Backlog + Tasks): William (2109688) -Taking Notes of the meetings + proof of meetings: Shan (2295593) -Software Sprint: 
+
+* Updating Taiga.io (User Stories + Backlog + Tasks): William (2109688) -Taking Notes of the meetings + proof of meetings: Shan (2295593) -Software Sprint: 
 Further work on Login Page + Registration: Yaakov (2153048) + Tawanda (2154154) 
 Further work on the Home Page: Moshe (2153026) 
--Github Wiki (Software Architecture and Design): Tawanda (2154154) + Shan (2295593) 
--Continuous Integration: Shlomo (2153068)  
--Test Driven Desgin: Sisonke? (2130644) + Shan (2295593) + William (2109688) 
--Project Polish: Meeting on Sunday 
+* Github Wiki (Software Architecture and Design): Tawanda (2154154) + Shan (2295593) 
+* Continuous Integration: Shlomo (2153068)  
+* Test Driven Desgin: Sisonke? (2130644) + Shan (2295593) + William (2109688) 
+* Project Polish: Meeting on Sunday 
 
 _Meeting Schedule_
+
 Setting up a schedule to meet on a regular basis for regular meetings/scrums. 
 Lots of suggestions are being thrown around for the 2nd meeting to prepare for Rylan, here is what people have somewhat agreed upon but everything is still tentative. 
 1) Every Friday straight after our meeting with Rylan 
