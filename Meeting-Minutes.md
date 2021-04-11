@@ -9,8 +9,8 @@ _6 April 2021_
 * Sithole Tawanda
 * Shan O’Neil (minutes writer)
 * Sisonke Msezane
-* Yaakov Bril
-* Vusumzi Booi (meeting organiser)
+* Yaakov Brill
+* Vusumzi Booi (meetings organiser)
 
 **Members missing:**
 
@@ -83,7 +83,7 @@ _09-April-2021_
 * Moshe Brill
 * Sithole Tawanda
 * Shan O’Neil (minutes writer)
-* Yaakov Bril
+* Yaakov Brill
 * Vusumzi Booi (meeting organiser)
 
 **Members missing:**
@@ -158,7 +158,7 @@ _09-April-2021_
 * Moshe Brill
 * Sithole Tawanda
 * Shan O’Neil (minutes writer)
-* Yaakov Bril
+* Yaakov Brill
 * Vusumzi Booi (meeting organiser)
 
 **Members missing:**
@@ -183,7 +183,7 @@ Further work on Login Page + Registration: Yaakov (2153048) + Tawanda (2154154)
 Further work on the Home Page: Moshe (2153026) 
 * Github Wiki (Software Architecture and Design): Tawanda (2154154) + Shan (2295593) 
 * Continuous Integration: Shlomo (2153068)  
-* Test Driven Desgin: Sisonke? (2130644) + Shan (2295593) + William (2109688) 
+* Test Driven Design: Sisonke? (2130644) + Shan (2295593) + William (2109688) 
 * Project Polish: Meeting on Sunday 
 
 _Meeting Schedule_
