@@ -201,6 +201,42 @@ _User Stories Format + Acceptance Criteria (25:20 minutes into the relevant meet
 
 From what it sounds to me, this is basically answering the question “Why is the user interacting with this?” so for a registration page it’s simple “To register an account”. But I’m not 100% sure since Rylan glossed over it. The acceptance criteria are just testing for all possible things that can happen. So for example Test 1 would be all correct inputs are given, and when you try to submit the details, the input is seen as valid while Test 2 would be if some part of the input is invalid and the program will spit out an error message. Rylan specifically mentions if the date of birth input is valid or invalid as acceptance criteria, so I’m not sure if you’d have a test for each input on a registration page for example but it would make sense to me that you would. 
 
+# Sprint Retrospective with Tutor
+
+_12 April 2021_
+
+**Members present:**
+
+* Ahmad Soni (Tutor)
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Sisonke Msezane
+* Yaakov Brill
+* Vusumzi Booi (meetings organiser)
+
+**Members missing:**
+
+None
+
+Yaakov shares his screen and is showing the tutor a rundown of our code and the database.
+
+Confused our minutes sprint retrospective with the sprint planning and sprint review.
+
+Need to have a top-down approach that explains our program and how it works, we sort of have it with our Readme + Description.
+
+The focus of Sprint 1 for our project was more on the daily scrums and proof of them.
+
+5 commits from all members, Tawanda and Sisonke didn’t do any commits. People who don’t commit need to be shown they are doing work at other places like on Taiga or in our documentation.
+
+In future you need to have a release ready for each Sprint, for this Sprint we didn’t have a release ready prior to the meeting but could just make one for this retrospective.
+
+Missing both Travis CI and Code Badges.
+
+Soni suggests we try and have everything ready that we are still missing from Sprint 1 that we need to get down now like the Badges.
+
+
 # Daily Scrums
 
 _6 April 2021_
