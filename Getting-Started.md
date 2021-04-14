@@ -1,3 +1,7 @@
-**REGISTRATION LOGIN AND HOME PAGES**
+# Getting Started
 
-The registration page requires you to enter your name, surname, date of birth, email address and password. The password does not accept anything less than 6 characters. The details are stored in Firebase where the user password is encrypted. In the login page you will only be required to enter an email address and the password and click the button login. If the credentials are correct, you will be taken to the home page, where you can view our range of products.
+### REGISTRATION
+The registration page requires you to enter your name, surname, date of birth, email address and password. The password does not accept anything less than 6 characters. The details are stored in Firebase where the user password is encrypted. 
+
+### LOGIN
+In the login page you will only be required to enter an email address and the password and click the button login. If the credentials are correct, you will be taken to the home page, where you can view our range of products.
