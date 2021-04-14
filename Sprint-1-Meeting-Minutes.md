@@ -318,8 +318,6 @@ _11 April 2021_
 
 * Sisonke Msezane
 
-Sisonke missing 
-
 Yaakov posted code onto GitHub. Says readme can be improved.
  
 Auto login functionality has been added. Passwords are now hidden on the webpage. 
