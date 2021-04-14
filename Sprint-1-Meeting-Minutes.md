@@ -355,6 +355,8 @@ _14 April 2021_
 
 * Vusumzi Booi
 
+[Discord Daily Scrum](https://docdro.id/7W0zMOz)
+
 This meeting was spent discussing the Sprint Retrospective with our tutor and discussing how we’ll assign work and finish everything so that Sprint 1 is ready and finished for our meeting with Rylan
 
 _Meeting roles assigned after discussing the Sprint Retrospective:_
