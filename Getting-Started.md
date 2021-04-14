@@ -1,5 +1,3 @@
-# Getting Started
-
 ### REGISTRATION
 The registration page requires you to enter your name, surname, date of birth, email address and password. The password does not accept anything less than 6 characters. The details are stored in Firebase where the user password is encrypted. 
 
