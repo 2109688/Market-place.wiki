@@ -1,6 +1,7 @@
-# About our home page
+### About our home page
 
-### The home page includes a top navigator that allows a user to have full control over the navigation through the different Wits Market Place pages. It is consisted of a summary of all our other pages. 
+The home page includes a top navigator that allows a user to have full control over the navigation through the different Wits Market Place pages. It is consisted of a summary of all our other pages. 
+
 These include:
 
 *  products- a section which contains some of our customers' favourite products
