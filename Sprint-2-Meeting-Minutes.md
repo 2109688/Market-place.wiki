@@ -1,4 +1,4 @@
-# Sprint 2 Meeting with Rylan
+# Sprint Planning
 _19 April 2021_
 
 **Members present:**
