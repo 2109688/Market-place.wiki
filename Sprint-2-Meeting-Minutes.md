@@ -32,3 +32,31 @@ Whenever a buy happens, we want to keep track of it.
 Add a cart button to the homepage navigation bar, we can code it later to work like a standard cart button.
 
 Product name, price, quantity, list of all the items added to the cart, buy button at the bottom of a cart button.
+
+# Daily Scrum
+
+_25 April 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+
+**Members missing:**
+
+* Sisonke Msezane
+
+This meeting was spent discussing who will have which roles going into Sprint 2
+
+_Roles being assigned_
+* Proof of scrum: Shan
+* Requirement Analysis: William
+* Software Architecture and Design: Shan + Tawanda
+* Software Sprint: Yaakov + Moshe
+* Continious Integration: Shlomo
+* Test Driven Development: Shlomo + Tawanda + Sisonke + Shan? and maybe more people in the future
+* Project Polish: Everyone
