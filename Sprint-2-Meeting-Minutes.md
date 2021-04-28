@@ -60,3 +60,24 @@ _Roles being assigned_
 * Continious Integration: Shlomo
 * Test Driven Development: Shlomo + Tawanda + Sisonke + Shan? and maybe more people in the future
 * Project Polish: Everyone
+
+***
+
+_25 April 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+
+**Members missing:**
+
+* Sisonke Msezane
+* Sithole Tawanda
+
+This meeting was simply to discuss progress being made on each persons role in the project and how far they are with the work in Sprint 2.
+
+The next meeting will be during the weekend due to Sprint 2 nearly being due so we can discuss progress further.
