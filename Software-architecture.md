@@ -2,12 +2,12 @@
 The Market-place an online store, designed to help people access products easier. This document will provide an overview of market-place, the functionalities of it, decisions made to make the it better and challenges faced when making the app
 
 # GOALS AND CONTRAINS
--The web-based app needs to be able to create and save profiles, thus be able to capture and save login details. The passwords saved need to be encrypted so user accounts can be saved.
--It needs to be have a cart so users can be able to add all the products they want to purchase and check the out at once.
--It must have an online encrypted payment option, which might not be an easy task to achieve, so the it will stick to payment on delivery at the moment.
--Having all variety of product is also not easy achievable, so we it will start will a small amount of product which will be added as time goes on.
--Functionality that saves products user has checked before will be added provided there's time when the important functionalities are done.
--It must be able to capture location and contact details.
+- The web-based app needs to be able to create and save profiles, thus be able to capture and save login details. The passwords saved need to be encrypted so user accounts can be saved.
+- It needs to be have a cart so users can be able to add all the products they want to purchase and check the out at once.
+- It must have an online encrypted payment option, which might not be an easy task to achieve, so the it will stick to payment on delivery at the moment.
+- Having all variety of product is also not easy achievable, so we it will start will a small amount of product which will be added as time goes on.
+- Functionality that saves products user has checked before will be added provided there's time when the important functionalities are done.
+- It must be able to capture location and contact details.
 
 # THE MARKET PLACE FUNCTIONALITIES
 - Registration and Login
