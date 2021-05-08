@@ -49,6 +49,6 @@ The process layer has all the classes that executes all the information retrieve
 The Storage layer has the classes that saves the user information, the list of products that are available and the list of orders made.
 
 
-# Architecture diagram**
+# Architecture diagram
 ...............to be added
 
