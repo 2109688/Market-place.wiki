@@ -10,12 +10,12 @@ The Market-place an online store, designed to help people access products easier
 -It must be able to capture location and contact details.
 
 # THE MARKET PLACE FUNCTIONALITIES
--Registration and Login
--view product and add to cart
--clear cart
--add delivery location
--add contact details 
--check-out product
+- Registration and Login
+- view product and add to cart
+- clear cart
+- add delivery location
+- add contact details 
+- check-out product
 
 
 ## Registration and Login
