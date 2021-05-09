@@ -1,4 +1,4 @@
-# INTRODUCTION
+![](aa4b94bc64c10157b8945891b387174d66c81bf3)# INTRODUCTION
 The Market-place an online store, designed to help people access products easier. This document will provide an overview of market-place, the functionalities of it, decisions made to make the it better and challenges faced when making the app
 
 # GOALS AND CONTRAINS
@@ -50,5 +50,4 @@ The Storage layer has the classes that saves the user information, the list of p
 
 
 # Architecture diagram
-...............to be added
-
+![](https://app.diagrams.net/#HTawandaSithole%2FMarket-place%2Fmain%2FUntitled%20Diagram.drawio)
